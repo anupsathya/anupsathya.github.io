@@ -232,6 +232,45 @@ contribution {
     display: block;
 }
 
+h4.pub-group {
+    margin: 2rem 0 0.25rem 0;
+}
+
+h3 + h4.pub-group {
+    margin-top: 0;
+}
+
+.pub-group-note {
+    font-size: var(--font-size-xs);
+    font-style: italic;
+    opacity: 0.6;
+    margin-bottom: 1rem;
+}
+
+thumbnail {
+    flex: 0 0 10.5rem;
+    width: 10.5rem;
+    height: 7rem;
+    display: none; /* thumbnails hidden for now: set to block to show them */
+    overflow: hidden;
+    background: #F4F1EC;
+}
+
+thumbnail img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+thumbnail.contain {
+    background: #FFF;
+}
+
+thumbnail.contain img {
+    object-fit: contain;
+}
+
 paper {
     flex: 1;
     min-width: 0;
@@ -376,6 +415,17 @@ row:has(.note-content) col-4 {
 
     number {
         margin-bottom: 0;
+    }
+
+    thumbnail {
+        flex: unset;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 2;
+    }
+
+    thumbnail:empty {
+        display: none;
     }
 
     contribution {
